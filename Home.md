@@ -3,7 +3,7 @@
 
 ### 制約事項
 Chrome でしか動作しません。
-
-![](https://pbs.twimg.com/profile_images/458854327684038656/LmU0s_jl.png)
 ### 診断結果
 [こちら](Results)
+
+![](https://pbs.twimg.com/profile_images/458854327684038656/LmU0s_jl.png)
